@@ -1,11 +1,11 @@
 // PDF dosya adlarını ve buton yazılarını buradan değiştirebilirsin.
 const PDFS = [
-  { title: "Homebrew 1", file: "homebrew1.pdf" },
-  { title: "Homebrew 2", file: "homebrew2.pdf" },
-  { title: "Homebrew 3", file: "homebrew3.pdf" },
-  { title: "Homebrew 4", file: "homebrew4.pdf" },
-  { title: "Homebrew 5", file: "homebrew5.pdf" },
-  { title: "Homebrew 6", file: "homebrew6.pdf" },
+  { title: "Insight Check Ranger", file: "homebrew1.pdf" },
+  { title: "Martials Overhaul: Fighter", file: "homebrew2.pdf" },
+  { title: "Martials Overhaul: Barbarian", file: "homebrew3.pdf" },
+  { title: "Martials Overhaul: Monk", file: "homebrew4.pdf" },
+  { title: "Martials Overhaul: Rogue", file: "homebrew5.pdf" },
+  { title: "Martials Overhaul: Ranger", file: "homebrew6.pdf" },
 ];
 
 const shelf = document.getElementById("shelf");
